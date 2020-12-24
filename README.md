@@ -6,7 +6,7 @@ This is an updated and greatly simplified derivative of [golden-ratio.el](https:
 
 # Overview
 
-![Screenshot](screenshot.png)
+![Screenshot showing three windows stacked horizontally and vertially.  The active window occupies a larger share of the frame.](screenshot.png)
 
 Running a divider down the middle of a user interface violates basic design principles, creating a cramped editing environment.  Unfortunately, this is the reality for most Emacs users.  Whether or not you believe in its cosmic significance, the golden ratio is a tried and true method of sectioning space in a pleasing manner.
 
